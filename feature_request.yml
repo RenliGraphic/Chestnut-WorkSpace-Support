@@ -1,0 +1,28 @@
+name: "Feature Request / Предложить функцию"
+description: "Suggest an improvement for Chestnut WorkSpace"
+title: "[Feature]: "
+labels: ["enhancement", "received"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem / Какую проблему решает функция?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Suggestion / Предлагаемая функция"
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: "Expected behavior / Ожидаемое поведение"
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional information / Дополнительная информация"
