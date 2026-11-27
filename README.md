@@ -1,4 +1,4 @@
-# Chestnut WorkSpace — Support
+# Chestnut WorkSpace - Support
 
 ## Поддержка на русском языке
 
@@ -10,7 +10,7 @@ Chestnut WorkSpace - это настольное приложение Windows д
 
 - [Официальный сайт](https://chestnut-website-sigma.vercel.app/)
 - [Microsoft Store](https://apps.microsoft.com/detail/9NNR13GH2H3W)
-- [Telegram News] (https://t.me/CNutNews)
+- [Telegram News](https://t.me/CNutNews)
 - [FAQ](https://chestnut-website-sigma.vercel.app/#faq)
 - [Политика конфиденциальности](https://chestnut-website-sigma.vercel.app/privacy.html)
 - [Условия использования](https://chestnut-website-sigma.vercel.app/terms.html)
