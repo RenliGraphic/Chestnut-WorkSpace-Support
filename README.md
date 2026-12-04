@@ -1,6 +1,6 @@
 # Chestnut WorkSpace - Support
 
-Официальный репозиторий поддержки для Chestnut WorkSpace
+Официальный репозиторий поддержки для Chestnut WorkSpace, он также используется для распространения пакетов установки
 
 Chestnut WorkSpace - это настольное приложение Windows для управления лидерами, взаимодействия с клиентами, задач, примечаний и аналитики.
 
@@ -26,7 +26,7 @@ Chestnut WorkSpace - это настольное приложение Windows д
 
 ---
 
-Official support repository for Chestnut WorkSpace
+Official support repository for Chestnut WorkSpace, also used to distribute installation packages
 
 Chestnut WorkSpace is a Windows desktop application for lead management, client outreach, tasks, notes, and analytics.
 
