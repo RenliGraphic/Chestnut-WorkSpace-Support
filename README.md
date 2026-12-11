@@ -1,4 +1,4 @@
-# Chestnut WorkSpace - Support
+# Chestnut WorkSpace
 
 Официальный репозиторий поддержки для Chestnut WorkSpace, он также используется для распространения пакетов установки
 
